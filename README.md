@@ -31,7 +31,7 @@ To run the application locally:
 
 ## File Structure
 
-* [index.php](file:///Users/gitsadap/stat/index.php) - Main UI layout and dashboard template.
+* [index.html](file:///Users/gitsadap/stat/index.html) - Main UI layout and dashboard template.
 * [api.php](file:///Users/gitsadap/stat/api.php) - Math engine & REST API backend.
 * [script.js](file:///Users/gitsadap/stat/script.js) - UI controllers, event handling, and Chart.js rendering.
 * [stats.js](file:///Users/gitsadap/stat/stats.js) - Client-side statistical calculation helpers.
